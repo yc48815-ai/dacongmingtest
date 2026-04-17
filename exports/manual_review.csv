@@ -1,0 +1,2 @@
+review_label,match_candidate_id,poly_market_id,pinnacle_market_id,score,mapping_method,mapping_confidence,status,manual_decision
+UNKNOWN,7,1,19,26.4151,weak_fuzzy,0.2642,manual,

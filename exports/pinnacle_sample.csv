@@ -1,0 +1,4 @@
+event_id,event_name,start_time,sport,market_id,question,rules_text,best_bid,best_ask,ts
+pin_evt_001,Trump out as President before GTA VI?,2026-12-31 00:00:00,politics,pin_mkt_001,Trump out as President before GTA VI?,Market settles by official announcement. Overtime not included. Void if cancelled.,0.47,0.51,2026-04-17 14:40:00
+pin_evt_002,Will Jesus Christ return before GTA VI?,2026-12-31 00:00:00,religion,pin_mkt_002,Will Jesus Christ return before GTA VI?,Market resolves per listed rule source. Void if postponed or cancelled.,0.44,0.49,2026-04-17 14:40:00
+pin_evt_003,New Playboi Carti Album before GTA VI?,2026-12-31 00:00:00,music,pin_mkt_003,New Playboi Carti Album before GTA VI?,Including overtime if applicable. Refund on abandoned event.,0.52,0.57,2026-04-17 14:40:00
